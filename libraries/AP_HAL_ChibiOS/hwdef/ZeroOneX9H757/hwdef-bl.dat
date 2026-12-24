@@ -4,6 +4,7 @@
 # MCU class and specific type
 MCU STM32H7xx STM32H757xx
 define CORE_CM7
+define SMPS_PWR
 
 # crystal frequency
 OSCILLATOR_HZ 16000000
